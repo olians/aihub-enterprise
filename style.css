@@ -1,0 +1,307 @@
+/* ============================================================
+   AI HUB ENTERPRISE — STYLESHEET
+   Substitui Tailwind CDN por CSS nativo equivalente.
+   Mantém exatamente o mesmo visual do original.
+   ============================================================ */
+
+/* ── GOOGLE FONTS ─────────────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+/* ── CUSTOM PROPERTIES (DESIGN TOKENS) ───────────────────── */
+:root {
+  --primary: #21808d;
+  --primary-hover: #1a6873;
+  --dark: #13343b;
+  --bg: #fcfcf9;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+}
+
+/* ── DARK MODE TOKENS ─────────────────────────────────────── */
+.dark-mode {
+  --bg: #0f172a;
+  --surface: #1e293b;
+  --border: #334155;
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+}
+
+/* ── RESET & BASE ─────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  background: none;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* ── COMPONENT: ENTERPRISE CARD ──────────────────────────── */
+.enterprise-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 2.5rem;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.enterprise-card:hover {
+  transform: translateY(-12px);
+  border-color: var(--primary);
+  box-shadow: 0 30px 60px -15px rgba(33, 128, 141, 0.15);
+}
+
+/* ── COMPONENT: BTN ACCESS ───────────────────────────────── */
+.btn-access {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 10px 20px -5px rgba(33, 128, 141, 0.4);
+  transition: all 0.2s ease;
+  border-radius: 1rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btn-access:hover {
+  background: var(--primary-hover);
+  transform: scale(1.03);
+}
+
+/* ── COMPONENT: SCORE BAR ────────────────────────────────── */
+.score-bar-bg {
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.dark-mode .score-bar-bg {
+  background: #334155;
+}
+
+.score-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 1s ease-out;
+}
+
+/* ── COMPONENT: BADGE ELITE ──────────────────────────────── */
+.badge-elite {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  box-shadow: 0 4px 12px rgba(217, 119, 6, 0.2);
+  color: white;
+  font-size: 10px;
+  font-weight: 900;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  display: inline-block;
+}
+
+/* ── COMPONENT: MODAL ────────────────────────────────────── */
+.modal-blur {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* ── ANIMATIONS ───────────────────────────────────────────── */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+/* ── SCROLLBAR ────────────────────────────────────────────── */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ── ACCESSIBILITY ────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ── SEARCH INPUT ─────────────────────────────────────────── */
+#search-input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 3rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+  font-size: 0.875rem;
+  font-family: inherit;
+  color: var(--text-main);
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+#search-input:focus {
+  box-shadow: 0 0 0 2px rgba(33, 128, 141, 0.4);
+  border-color: var(--primary);
+}
+
+.dark-mode #search-input {
+  background: #1e293b;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+.dark-mode #search-input::placeholder {
+  color: #64748b;
+}
+
+/* ── SELECT ───────────────────────────────────────────────── */
+#sort-select {
+  background: #f8fafc;
+  border: none;
+  border-radius: 1rem;
+  padding: 0.75rem 2.5rem 0.75rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #475569;
+  font-family: inherit;
+  outline: none;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+}
+
+.dark-mode #sort-select {
+  background-color: #1e293b;
+  color: #f1f5f9;
+}
+
+/* ── TABLE ────────────────────────────────────────────────── */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  vertical-align: middle;
+}
+
+/* ── COMPARE BADGE ────────────────────────────────────────── */
+#compare-badge {
+  position: relative;
+}
+
+#compare-count {
+  position: absolute;
+  top: -0.25rem;
+  right: -0.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  background: #ef4444;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+}
+
+/* ── FILTER INDICATOR ─────────────────────────────────────── */
+#filter-indicator {
+  margin-top: 1rem;
+  padding-left: 1.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+#active-list {
+  color: var(--primary);
+}
+
+/* ── DARK MODE OVERRIDES ──────────────────────────────────── */
+.dark-mode nav {
+  background-color: rgba(15, 23, 42, 0.8) !important;
+  border-color: #334155 !important;
+}
+
+.dark-mode .enterprise-card {
+  background: var(--surface);
+  border-color: var(--border);
+}
+
+.dark-mode .modal-inner-bg {
+  background: var(--surface);
+}
+
+/* ── PRINT ────────────────────────────────────────────────── */
+@media print {
+  nav, #filter-tabs, #compare-badge, .btn-access { display: none; }
+  .enterprise-card { break-inside: avoid; }
+}

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- SEO E METADADOS ENTERPRISE -->
+  <title>AI Hub Enterprise | Comparativo Profissional de Inteligência Artificial</title>
+  <meta name="description" content="Plataforma de inteligência de mercado para análise e comparação de ferramentas de IA. Score técnico, métricas de performance e suporte PT-BR.">
+  <meta name="keywords" content="IA, Inteligência Artificial, Vídeo IA, Imagem IA, Comparativo de Software, Enterprise IA">
+
+  <!-- OPEN GRAPH -->
+  <meta property="og:title" content="AI Hub Enterprise - O Guia Profissional de IA">
+  <meta property="og:description" content="Decisões baseadas em dados para o seu workflow de IA profissional.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- TWITTER CARD -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Hub Enterprise - O Guia Profissional de IA">
+  <meta name="twitter:description" content="30+ ferramentas de IA analisadas com score técnico e métricas de performance.">
+
+  <!-- LUCIDE ICONS (CDN) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- TAILWIND CSS (CDN para classes utilitárias dos componentes dinâmicos) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Desativa o preflight do Tailwind para não conflitar com nosso CSS base
+    if (typeof tailwind !== 'undefined') {
+      tailwind.config = { corePlugins: { preflight: false } };
+    }
+  </script>
+
+  <!-- SCHEMA JSON-LD (SEO) — Preenchido dinamicamente pelo módulo seo.js -->
+  <script id="seo-schema" type="application/ld+json"></script>
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════
+       HEADER / NAV ENTERPRISE
+  ══════════════════════════════════════════════════════════ -->
+  <nav
+    class="sticky top-0 z-[100] border-b border-slate-200 bg-white/80 backdrop-blur-md"
+    role="banner"
+  >
+    <div class="max-w-[1600px] mx-auto px-6 h-20 flex items-center justify-between">
+
+      <!-- Logo -->
+      <div class="flex items-center gap-4">
+        <div
+          class="w-12 h-12 bg-[#21808d] rounded-2xl flex items-center justify-center text-white shadow-xl"
+          aria-hidden="true"
+        >
+          <i data-lucide="shield-check" class="w-6 h-6"></i>
+        </div>
+        <div class="hidden md:block">
+          <h1 class="text-xl font-black tracking-tighter">
+            AI HUB <span class="text-[#21808d]">ENTERPRISE</span>
+          </h1>
+          <p class="text-[9px] font-bold text-slate-400 uppercase tracking-[0.2em]">
+            Market Intelligence v2.0
+          </p>
+        </div>
+      </div>
+
+      <!-- Busca central -->
+      <div class="flex-1 max-w-xl mx-12 hidden lg:flex relative">
+        <i
+          data-lucide="search"
+          class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 w-4 h-4"
+          aria-hidden="true"
+        ></i>
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Pesquisar 30+ ferramentas por nome, tag ou perfil..."
+          aria-label="Pesquisar ferramentas de IA"
+          autocomplete="off"
+          class="w-full pl-12 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-sm focus:ring-2 focus:ring-[#21808d] outline-none transition-all"
+        >
+      </div>
+
+      <!-- Controles do header -->
+      <div class="flex items-center gap-3">
+        <!-- Toggle de tema -->
+        <button
+          id="theme-toggle"
+          class="p-3 bg-slate-100 rounded-2xl text-slate-500 hover:text-[#21808d] transition-all"
+          aria-label="Alternar tema claro/escuro"
+        >
+          <i data-lucide="sun" class="w-5 h-5" aria-hidden="true"></i>
+        </button>
+
+        <!-- Separador -->
+        <div class="h-8 w-[1px] bg-slate-200 mx-2" aria-hidden="true"></div>
+
+        <!-- Badge de comparação -->
+        <button
+          id="compare-badge"
+          class="hidden relative p-3 bg-slate-100 rounded-2xl text-[#21808d] transition-all"
+          aria-label="Comparar ferramentas selecionadas"
+        >
+          <i data-lucide="layers" class="w-5 h-5" aria-hidden="true"></i>
+          <span
+            id="compare-count"
+            class="absolute -top-1 -right-1 w-5 h-5 bg-red-500 text-white text-[10px] font-bold rounded-full flex items-center justify-center border-2 border-white"
+            aria-live="polite"
+          >0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════════════════════ -->
+  <header
+    class="max-w-7xl mx-auto px-6 py-20 text-center"
+    role="region"
+    aria-label="Apresentação da plataforma"
+  >
+    <div class="inline-flex items-center gap-2 px-4 py-2 bg-teal-50 text-teal-700 text-[10px] font-bold rounded-full mb-8 border border-teal-100 uppercase tracking-widest">
+      <i data-lucide="trending-up" class="w-3 h-3" aria-hidden="true"></i>
+      Inteligência de Mercado 2026
+    </div>
+
+    <h2 class="text-6xl md:text-8xl font-black mb-8 tracking-tighter text-[#13343b] leading-[0.9]">
+      A Elite das <br>
+      <span class="text-[#21808d]">Ferramentas IA.</span>
+    </h2>
+
+    <p class="text-slate-500 text-xl max-w-3xl mx-auto mb-12 font-medium leading-relaxed">
+      Investigação técnica completa sobre o ecossistema de Inteligência Artificial.
+      30+ ferramentas analisadas sob critérios de performance corporativa.
+    </p>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════
+       FILTROS
+  ══════════════════════════════════════════════════════════ -->
+  <section
+    class="max-w-[1600px] mx-auto px-6 mb-16"
+    aria-label="Filtros e ordenação"
+  >
+    <div class="bg-white border border-slate-200 rounded-[3rem] p-6 shadow-sm flex flex-col lg:flex-row items-center gap-8">
+
+      <!-- Tabs de categoria — injetadas pelo módulo filters.js -->
+      <div
+        id="filter-tabs"
+        class="flex flex-wrap gap-2 flex-1 no-scrollbar overflow-x-auto"
+        role="group"
+        aria-label="Filtrar por categoria"
+      ></div>
+
+      <!-- Controles adicionais -->
+      <div class="flex flex-wrap gap-4 w-full lg:w-auto items-center">
+        <!-- Ordenação -->
+        <select
+          id="sort-select"
+          class="bg-slate-50 border-none rounded-2xl px-5 py-3 text-sm font-bold text-slate-600 outline-none"
+          aria-label="Ordenar ferramentas por"
+        >
+          <option value="score_desc">Melhor Score</option>
+          <option value="name_asc">A-Z</option>
+          <option value="value_desc">Melhor Valor</option>
+        </select>
+
+        <div class="flex gap-2">
+          <!-- Filtro PT-BR -->
+          <button
+            id="toggle-ptbr"
+            class="flex items-center gap-2 bg-slate-50 px-5 py-3 rounded-2xl text-sm font-bold text-slate-600 transition-all border-2 border-transparent"
+            aria-pressed="false"
+            aria-label="Mostrar apenas ferramentas com suporte PT-BR"
+          >
+            <i data-lucide="languages" class="w-4 h-4" aria-hidden="true"></i>
+            PT-BR
+          </button>
+
+          <!-- Filtro Gratuitas -->
+          <button
+            id="toggle-free"
+            class="bg-slate-50 px-5 py-3 rounded-2xl text-sm font-bold text-slate-600 transition-all border-2 border-transparent"
+            aria-pressed="false"
+            aria-label="Mostrar apenas ferramentas gratuitas"
+          >
+            Gratuitas
+          </button>
+
+          <!-- Limpar filtros -->
+          <button
+            id="clear-filters"
+            class="p-3 bg-red-50 text-red-500 rounded-2xl hover:bg-red-100 transition-all"
+            aria-label="Limpar todos os filtros"
+          >
+            <i data-lucide="filter-x" class="w-5 h-5" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Indicador de filtros ativos -->
+    <div
+      id="filter-indicator"
+      class="mt-4 px-6 text-xs font-bold text-slate-400 uppercase tracking-widest hidden"
+      aria-live="polite"
+      aria-atomic="true"
+    >
+      Filtros ativos: <span id="active-list" class="text-[#21808d]"></span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       GRID PRINCIPAL
+  ══════════════════════════════════════════════════════════ -->
+  <main
+    class="max-w-[1600px] mx-auto px-6 pb-40"
+    id="main-content"
+    role="main"
+    aria-label="Lista de ferramentas de IA"
+  >
+    <!-- Grid de cards — preenchido pelo módulo cards.js -->
+    <div
+      id="main-grid"
+      class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-10"
+      aria-live="polite"
+      aria-atomic="false"
+    ></div>
+
+    <!-- Estado vazio -->
+    <div
+      id="empty-state"
+      class="hidden py-40 text-center"
+      role="status"
+      aria-live="polite"
+    >
+      <div
+        class="w-24 h-24 bg-slate-100 rounded-full flex items-center justify-center mx-auto mb-6"
+        aria-hidden="true"
+      >
+        <i data-lucide="search-x" class="text-slate-300 w-12 h-12"></i>
+      </div>
+      <h4 class="text-2xl font-black text-slate-400">Nenhum dado encontrado.</h4>
+      <p class="text-slate-500">Tente ajustar os critérios de filtragem.</p>
+    </div>
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════
+       MODAL ROOT — Gerenciado pelo módulo modals/base.js
+  ══════════════════════════════════════════════════════════ -->
+  <div
+    id="modal-root"
+    class="hidden fixed inset-0 z-[200] bg-slate-900/40 modal-blur flex items-center justify-center p-4 overflow-hidden"
+    role="presentation"
+  ></div>
+
+  <!-- ═══════════════════════════════════════════════════════
+       ENTRY POINT — Módulo principal da aplicação
+  ══════════════════════════════════════════════════════════ -->
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
